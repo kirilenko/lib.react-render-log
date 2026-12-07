@@ -8,10 +8,10 @@ Monorepo for the [`react-render-log`](https://www.npmjs.com/package/react-render
 
 ## Requirements
 
-| Tool | Version                                    |
-| ---- | ------------------------------------------ |
-| Node | 22.14+ or 24.10+ (`.nvmrc` pins `24.12.0`) |
-| pnpm | ≥ 10 (`10.34.9` pinned via corepack)       |
+| Tool | Version                              |
+| ---- | ------------------------------------ |
+| Node | ≥ 26.13 (`.nvmrc` pins `26.14.0`)    |
+| pnpm | ≥ 10 (`10.34.9` pinned via corepack) |
 
 ## Structure
 
